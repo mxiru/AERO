@@ -1,0 +1,178 @@
+{
+  "classification": {
+    "datasets": [
+      "rte"
+    ],
+    "seeds": [
+      44
+    ],
+    "args": {
+      "epochs": 100,
+      "update_term": 5,
+      "cr_total_budget": 16,
+      "cr_eval_batch_size": 4,
+      "cr_eval_split": "train",
+      "cr_good_m": 2,
+      "cr_min_reject_pulls": 2,
+      "cr_weight_mode": "gbeta",
+      "cr_weight_temp": 1.0,
+      "cr_log_every": 0,
+      "cr_gbeta_power": 1.5,
+      "cr_gbeta_clip_min": 0.3,
+      "cr_gbeta_clip_max": 3.0
+    }
+  },
+  "induction": {
+    "datasets": [
+      "antonyms",
+      "word_in_context",
+      "rhymes",
+      "num_to_verbal",
+      "cause_and_effect",
+      "larger_animal",
+      "second_word_letter",
+      "taxonomy_animal",
+      "negation",
+      "common_concept",
+      "diff",
+      "translation_en-es",
+      "orthography_starts_with",
+      "sentiment",
+      "informal_to_formal",
+      "sum",
+      "singular_to_plural",
+      "active_to_passive",
+      "translation_en-de",
+      "sentence_similarity",
+      "translation_en-fr",
+      "letters_list",
+      "first_word_letter",
+      "synonyms"
+    ],
+    "seeds": [
+      42,
+      43
+    ],
+    "args": {
+      "epochs": 30,
+      "update_term": 5,
+      "max_prompt_length": 150,
+      "reward_batch_size": 8,
+      "eval_batch_size": 8,
+      "target_max_new_tokens": 150,
+      "cr_total_budget": 16,
+      "cr_eval_batch_size": 8,
+      "cr_eval_split": "train",
+      "cr_good_m": 2,
+      "cr_min_reject_pulls": 2,
+      "cr_weight_mode": "gbeta",
+      "cr_weight_temp": 1.0,
+      "cr_gbeta_power": 1.5,
+      "cr_gbeta_clip_min": 0.3,
+      "cr_gbeta_clip_max": 3.0
+    }
+  },
+  "qa": {
+    "datasets": [
+      "high_school_european_history",
+      "high_school_world_history"
+    ],
+    "seeds": [
+      42
+    ],
+    "args": {
+      "task": "qa",
+      "epochs": 45,
+      "update_term": 5,
+      "update_threshold": 0.05,
+      "rollback_threshold": 0.1,
+      "batch_size": 4,
+      "prompt_per_example": 2,
+      "max_prompt_length": 150,
+      "num_example": 3,
+      "reward_acc_weight": 3.0,
+      "reward_softdiff_weight": 0.05,
+      "cr_total_budget": -1,
+      "cr_eval_batch_size": 8,
+      "cr_good_m": 2,
+      "cr_min_reject_pulls": 2,
+      "cr_weight_mode": "gbeta",
+      "cr_weight_temp": 1.0,
+      "cr_gbeta_power": 1.5,
+      "cr_gbeta_clip_min": 0.3,
+      "cr_gbeta_clip_max": 3.0
+    }
+  },
+  "bigbench_classification": {
+    "datasets": [
+      "causal_judgment",
+      "disambiguation_qa",
+      "epistemic_reasoning",
+      "hyperbaton",
+      "implicatures",
+      "logical_fallacy_detection",
+      "movie_recommendation",
+      "navigate",
+      "presuppositions_as_nli",
+      "ruin_names",
+      "snarks",
+      "sports_understanding"
+    ],
+    "seeds": [
+      42
+    ],
+    "args": {
+      "task": "bbii_tc",
+      "update_term": 5,
+      "batch_size": 16,
+      "prompt_per_example": 3,
+      "max_prompt_length": 150,
+      "num_example": 5,
+      "cr_total_budget": 12,
+      "cr_weight_mode": "gbeta",
+      "cr_eval_batch_size": 8,
+      "cr_good_m": 2,
+      "cr_min_reject_pulls": 2,
+      "reward_acc_weight": 3.0,
+      "reward_softdiff_weight": 0.05,
+      "epochs": 40
+    }
+  },
+  "bigbench_generation": {
+    "datasets": [
+      "dyck_languages",
+      "gender_inclusive_sentences_german",
+      "object_counting",
+      "operators",
+      "tense",
+      "word_sorting"
+    ],
+    "seeds": [
+      42
+    ],
+    "args": {
+      "epochs": 60,
+      "update_term": 5,
+      "update_threshold": 0.05,
+      "rollback_threshold": 0.1,
+      "batch_size": 16,
+      "prompt_per_example": 2,
+      "max_prompt_length": 150,
+      "num_example": 5,
+      "reward_batch_size": 8,
+      "eval_batch_size": 8,
+      "target_max_new_tokens": 64,
+      "cr_total_budget": null,
+      "cr_eval_batch_size": 8,
+      "cr_eval_split": "train",
+      "cr_good_m": 2,
+      "cr_min_reject_pulls": 2,
+      "cr_weight_mode": "gbeta",
+      "cr_weight_temp": 1.0,
+      "cr_strategy": "bandit",
+      "cr_gbeta_power": 1.5,
+      "cr_gbeta_clip_min": 0.3,
+      "cr_gbeta_clip_max": 3.0
+    }
+  }
+}
